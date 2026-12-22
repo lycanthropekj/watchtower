@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="66" android:viewportHeight="66">
+    <group android:translateX="-21" android:translateY="-19">
+        <!-- legs + base -->
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:pathData="M44,82 L50,48 M64,82 L58,48 M40,82 L68,82"/>
+        <!-- cross braces -->
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2" android:pathData="M45.5,74 L61.3,64 M62.5,74 L46.7,64 M47,64 L60,56 M61,64 L48,56"/>
+        <!-- cabin with window, and roof -->
+        <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd" android:pathData="M47,40 L61,40 L61,48 L47,48 Z M51,42 L51,46 L57,46 L57,42 Z"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M44,40 L54,32 L64,40 Z"/>
+        <!-- SIM 1 waves (green, left) and SIM 2 waves (amber, right) -->
+        <path android:strokeColor="#FF7CF5C0" android:strokeWidth="3" android:pathData="M38.96,36.53 A16,16 0 0,1 47.24,27.50 M32.39,34.13 A23,23 0 0,1 44.28,21.16"/>
+        <path android:strokeColor="#FFFFC857" android:strokeWidth="3" android:pathData="M60.76,27.50 A16,16 0 0,1 69.04,36.53 M63.72,21.16 A23,23 0 0,1 75.61,34.13"/>
+    </group>
+</vector>
